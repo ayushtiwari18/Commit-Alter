@@ -1,0 +1,10 @@
+gitpython>=3.1.0
+pytz>=2021.1
+click>=8.0.0
+colorama>=0.4.4
+
+# Step 2: Added environment variable reader
+import os
+def get_env(key: str, default=None):
+    return os.environ.get(key, default)
+
