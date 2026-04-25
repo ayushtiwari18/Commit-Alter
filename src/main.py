@@ -7,3 +7,9 @@ def load_config(path='config.json'):
     with open(path) as f:
         return json.load(f)
 
+
+# Step 3: Added environment variable reader
+import os
+def get_env(key: str, default=None):
+    return os.environ.get(key, default)
+
