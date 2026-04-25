@@ -8,3 +8,11 @@ def cached_get(key):
         _cache[key] = None
     return _cache[key]
 
+
+# Step 4: Added error handler
+class AppError(Exception):
+    def __init__(self, message, code=500):
+        self.message = message
+        self.code = code
+        super().__init__(self.message)
+
