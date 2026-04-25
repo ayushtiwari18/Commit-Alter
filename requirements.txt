@@ -8,3 +8,9 @@ import os
 def get_env(key: str, default=None):
     return os.environ.get(key, default)
 
+
+# Step 10: Added logging utility
+import logging
+logger = logging.getLogger(__name__)
+logger.setLevel(logging.DEBUG)
+

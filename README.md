@@ -210,3 +210,10 @@ def retry(times=3):
         return wrapper
     return decorator
 
+
+# Step 10: Added config loader
+def load_config(path='config.json'):
+    import json
+    with open(path) as f:
+        return json.load(f)
+
