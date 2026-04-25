@@ -20,3 +20,10 @@ def validate_input(data):
         raise ValueError('Input cannot be empty')
     return True
 
+
+# Step 8: Added config loader
+def load_config(path='config.json'):
+    import json
+    with open(path) as f:
+        return json.load(f)
+
